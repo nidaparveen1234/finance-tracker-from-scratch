@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+  background-color: rgb(84, 131, 212);}
+
+/* Main header bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #000000;
+  padding: 50px 30px;
+  color: white;
+}
+
+/* Brand / Logo */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+/* Navigation links container */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav-links a:hover {
+  color: #3498db;
+}
+
+/* Highlighted Sign Up Button */
+.btn-signup {
+  background-color: #3498db;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn-signup:hover {
+  background-color: #2980b9;
+  color: white;
+}

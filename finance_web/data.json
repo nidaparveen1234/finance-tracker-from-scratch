@@ -1,0 +1,32 @@
+{
+    "1": {
+        "Expense": 100,
+        "Category": "Food",
+        "Date": "2026-11-10"
+    },
+    "2": {
+        "Expense": 200,
+        "Category": "Travel",
+        "Date": "2026-11-11"
+    },
+    "3": {
+        "Expense": 50,
+        "Category": "foood",
+        "Date": "4-4"
+    },
+    "4": {
+        "Expense": 20,
+        "Category": "food",
+        "Date": "12-4"
+    },
+    "5": {
+        "Expense": 500,
+        "Category": "cloths",
+        "Date": "12-4"
+    },
+    "6": {
+        "Expense": 500,
+        "Category": "cloths",
+        "Date": "12-4"
+    }
+}

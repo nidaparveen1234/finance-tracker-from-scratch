@@ -2,7 +2,7 @@ from fastapi import FastAPI
 import json
 from pydantic import BaseModel
 app = FastAPI()
-
+# get message from http://127.0.0.1:8000/docs
 @app.get("/")
 def greet_browser():
     return {"message": "hello Welcome to my Finance Tracker"}
@@ -13,13 +13,13 @@ def about_fn():
 
 @app.get("/expenses/{serial_no}")
 def get_value(serial_no: str):
-    with open("../finance/data.json", "r") as file:
+    with open("data.json", "r") as file:
             loaded_dict = json.load(file)
             return loaded_dict[serial_no]
 
 @app.get("/expenses")
 def get_all():
-     with open("../finance/data.json", "r") as file:
+     with open("data.json", "r") as file:
           loaded_dict = json.load(file)
           return loaded_dict
      
@@ -30,7 +30,7 @@ class Expenses(BaseModel):
 
 @app.post("/expenses")
 def add_expense(expense: Expenses):
-    with open("../finance/data.json", "r") as file:
+    with open("data.json", "r") as file:
         loaded_dict = json.load(file)
 
         serial = str(len(loaded_dict) + 1)
@@ -41,7 +41,7 @@ def add_expense(expense: Expenses):
             "Date": expense.Date
         }
 
-    with open("../finance/data.json", "w") as file:
+    with open("data.json", "w") as file:
         json.dump(loaded_dict, file, indent=4)
 
     return {
