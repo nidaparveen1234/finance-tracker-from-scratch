@@ -38,15 +38,15 @@ body {
   color: #3498db;
 }
 
-/* Highlighted Sign Up Button */
-.btn-signup {
-  background-color: #3498db;
-  padding: 8px 16px;
-  border-radius: 5px;
-  font-weight: bold;
+.table{
+  width: 50px;
+  border-collapse:collapse ;
 }
-
-.btn-signup:hover {
-  background-color: #2980b9;
-  color: white;
+th,td{
+  border: 1px solid black;
+  padding: 8px;
+  text-align: left;
+}
+th{
+  background-color: #f2f2f2;
 }
