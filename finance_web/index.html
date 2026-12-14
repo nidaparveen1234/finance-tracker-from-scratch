@@ -4,13 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Finance Tracker</title>
-    <link rel="stylesheet" href="style.css"
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-    <!-img src="C:\ME\finance-tracker-from-scratch\finance_web\logo.png" alt="Logo" width="150" height="50"->
     <nav class="navbar">
     <div class="logo">Finance Tracker</div>
+    <img src="logo.png" alt="Logo" width="150" height="50">
+
     <ul class="nav-links">
         <a href="#">Dashboard</a>
         <a href="#">Expenses</a>
@@ -20,7 +21,8 @@
     </nav>
 </header>
 <section aria-labelledby="welcome-heading">
-      <h2 id="welcome-heading">Welcome to your Finance Tracker</h2>
+  <div class="section1">
+      <h2 >Welcome to your Finance Tracker</h2>
       <p>Here's an overview of your spending.</p>
 
       <div>
@@ -34,8 +36,9 @@
           <p>0</p>
         </article>
       </div>
+    </div>
     </section>
-
+  <div class="section2">
     <!-- 4. Recent Expenses Table Section -->
     <section aria-labelledby="expenses-heading">
       <h2 id="expenses-heading">Recent Expenses</h2>
@@ -59,7 +62,25 @@
         </tbody>
       </table>
 
-      <p>Sample content for now.</p>
+      <form action="/submit" method="POST"><br>
+        <label for="expense">Expense:</label>
+        <input type="number" id="expense" name="expense" required><br><br>
+
+        <label for="category">Category:</label>
+        <select id="category" name="category" required><br><br>
+          <option value="">Chooose category-----</option>
+          <option value="food">Food</option>
+          <option value="cloths">Cloth</option>
+          <option value="stationary">Stationary</option>
+          <option value="travel">Travel</option>
+        </select><br><br>
+
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date" required><br><br>
+
+        <button class="button" type="submit">Submit</button>
+      </form>
     </section>
+    </div>
 </body>
 </html>

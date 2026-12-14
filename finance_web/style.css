@@ -1,7 +1,7 @@
 body {
   margin: 0;
   font-family: 'Times New Roman', Times, serif;
-  background-color: rgb(84, 131, 212);}
+  background-color:bisque}
 
 /* Main header bar */
 .navbar {
@@ -37,7 +37,25 @@ body {
 .nav-links a:hover {
   color: #3498db;
 }
-
+.section1{
+  text-align: center;
+  padding :10px;
+  border:30px;
+  margin :10px;
+  background-color:rgb(162, 162, 219);
+  color : white ;
+}
+.section2 {
+  text-align: justify;
+  padding: 40px 30px;
+  border:30px;
+  margin: 20px;
+  background-color: rgb(213, 190, 147);
+}
+.button{
+  background-color: red;
+  transition: background-color 0.3s ease ;
+}
 .table{
   width: 50px;
   border-collapse:collapse ;
