@@ -3,6 +3,7 @@ import json
 from pydantic import BaseModel
 app = FastAPI()
 # get message from http://127.0.0.1:8000/docs
+# http://127.0.0.1:5500/finance_web/
 @app.get("/")
 def greet_browser():
     return {"message": "hello Welcome to my Finance Tracker"}
